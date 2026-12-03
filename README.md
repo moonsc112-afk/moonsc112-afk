@@ -17,6 +17,12 @@ enforces the same checks, and prove it with a working PoC.
 - [mcp-policy-probe](https://github.com/moonsc112-afk/mcp-policy-probe): local
   harness that reproduces MCP tool policy bypasses on redirect hops, tool aliases,
   and argument confusion, with tests and a sample run.
+- [foundry-invariant-starter](https://github.com/moonsc112-afk/foundry-invariant-starter):
+  a Foundry invariant harness with a bounded handler, three accounting invariants,
+  and a deterministic replay.
+- [agent-policy-tests](https://github.com/moonsc112-afk/agent-policy-tests): 14
+  pytest cases for agent tool policy, covering aliases, path traversal, argument
+  confusion, and markdown image exfiltration.
 
 **Method**
 - PoC-first, not scanner output.
